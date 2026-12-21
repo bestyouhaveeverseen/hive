@@ -38,6 +38,18 @@ That's it: type a message and press Return.
 - **Council mode** (off unless you pick it): every AI answers, they rank each other's answers
   without seeing names, and one combines the best into the reply.
 - **Switch AIs mid-chat**: the new AI gets the conversation so far.
+- **Pictures in**: drop screenshots or photos on the chat, or paste them with ⌘V. Every AI sees them.
+- **Files and pictures out**: ask for a PowerPoint or a Word document and Hive builds the file from
+  the AI's answer. Ask for a picture and ChatGPT (Codex) draws it, if you have ChatGPT. Both show up in the chat.
+- **Fact-check mode**: one AI answers and an AI from another company checks it, marking only the
+  lines it disagrees with. Hover a marked line to see why.
+- **Quizzes**: paste a list of practice questions and Hive asks them one at a time, word for word,
+  marks your answers and shows your score.
+- **Files tab**: for a chat in a folder, see its files live, with the ones the AI changed marked.
+- **Blind duels** (off unless you turn them on in Settings): now and then two AIs answer without
+  names, you pick the better one, and Hive learns which AI you prefer.
+- **Wait for a limit**: when an AI is near its limit, Hive can send your message for you once the
+  limit resets. While it works, it keeps your Mac awake and lets you know when it needs you.
 
 ## Your accounts and safety
 
